@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Noticias con Panel de Administración",
+  "description": "Una aplicación web creada con React y Tailwind CSS que simula un sistema de gestión de noticias. Incluye una vista pública para leer artículos y un panel de administración para crear, editar y eliminar noticias (CRUD). Todos los datos se gestionan en el lado del cliente.",
+  "requestFramePermissions": []
+}
